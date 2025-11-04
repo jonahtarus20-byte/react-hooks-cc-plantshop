@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hooks-mock-code-challenge-plantshop/static/css/main.b213a747.css",
+    "main.js": "/react-hooks-mock-code-challenge-plantshop/static/js/main.95437618.js",
+    "index.html": "/react-hooks-mock-code-challenge-plantshop/index.html",
+    "main.b213a747.css.map": "/react-hooks-mock-code-challenge-plantshop/static/css/main.b213a747.css.map",
+    "main.95437618.js.map": "/react-hooks-mock-code-challenge-plantshop/static/js/main.95437618.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b213a747.css",
+    "static/js/main.95437618.js"
+  ]
+}
